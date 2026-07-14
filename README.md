@@ -20,8 +20,8 @@ and validation tables.
   ignition (a day/week wrap in the source export); the simulator extinguishes
   these immediately upon activation.
 - **Spatial validation** (`SpatialValidation/`): the script that quantifies the
-  coordinate-transformation error against WGS84 geodesic references (Table 3 of
-  the article) and its per-point output CSVs.
+  coordinate-transformation error against WGS84 geodesic references (reported
+  in the article) and its per-point output CSVs.
 - **Performance analysis** (`PerformanceExports/`): the raw performance logs and
   the script that generates the article performance figures.
 
