@@ -25,6 +25,16 @@ and validation tables.
 - **Performance analysis** (`PerformanceExports/`): the raw performance logs and
   the script that generates the article performance figures.
 
+### Running the analysis scripts
+
+The Python scripts in `SpatialValidation/` and `PerformanceExports/` require:
+
+```
+pip install pyproj pandas numpy matplotlib
+```
+
+Each script can then be run directly, e.g. `python spatial_error_validation.py`.
+
 ## Third-party assets
 
 - `Assets/NaughtyAttributes/` - MIT License (Denis Rizov).
@@ -48,7 +58,7 @@ This Unity 6 project simulates the progression of wildfire using real geospatial
 
 ## Project Structure Overview
 
-- **Scene file:** `Assets/Scenes/Real Terrain.unity`
+- **Scene file:** `Assets/Scenes/RealTerrain.unity`
 - **Main controller object:** `Fire Manager` (contains `FirePointFromJsonViewer`)
 - **JSON files folder:** `Assets/JSONS/`
   - `fire_burn_start.json` *(required)*
@@ -60,7 +70,7 @@ This Unity 6 project simulates the progression of wildfire using real geospatial
 
 ## Quick Start Checklist
 
-✅ Open `Real Terrain` scene  
+✅ Open `RealTerrain` scene  
 ✅ Select `Fire Manager` object  
 ✅ Load `fire_burn_start.json`  
 ✅ Load `fire_burn_end.json`  
@@ -71,7 +81,7 @@ This Unity 6 project simulates the progression of wildfire using real geospatial
 ## Step 1 - Open the Scene
 
 1. In the Unity Project window, navigate to `Assets/Scenes`.
-2. Double-click the scene named `Real Terrain`.
+2. Double-click the scene named `RealTerrain`.
 
 ![Open Scene](images/open_scene.png)
 
