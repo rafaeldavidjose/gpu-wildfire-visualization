@@ -1,0 +1,25 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+# IDE
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+# OS
+Thumbs.db
+.DS_Store
+
+# Never publish local notes / API tokens
+Assets/Utils.txt
+Assets/Utils.txt.meta
+
+# IDE folders
+.vscode/
+.idea/
